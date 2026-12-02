@@ -244,10 +244,8 @@ em { font-style: normal; }
 .footer__nav { display: flex; flex-wrap: wrap; gap: 8px; }
 .footer__nav a { border: 1px solid var(--cizgi); border-radius: 999px; padding: .55em 1.1em; font-size: 15px; transition: background .2s, color .2s; }
 .footer__nav a:hover { background: var(--krem); color: var(--siyah); }
-.footer__sign { display: flex; justify-content: space-between; align-items: flex-end; gap: 3vw; margin: clamp(40px, 6vw, 80px) 0 clamp(20px, 3vw, 40px); }
-.footer__big { font: 800 calc((100vw - 2 * var(--pad)) / 8.6)/.85 var(--display); letter-spacing: -.01em; background: linear-gradient(180deg, var(--bordo), var(--visne) 60%, transparent); -webkit-background-clip: text; background-clip: text; color: transparent; white-space: nowrap; }
-/* Simge imzası: koyu zeminde krem simge, Screen, ~%55 opaklık (kimlik kuralı). Süs deseni gibi tekrar edilmez. */
-.footer__imza { flex: none; width: clamp(40px, 5vw, 80px); height: auto; mix-blend-mode: screen; opacity: .55; margin-bottom: .6vw; }
+.footer__big { font: 800 calc((100vw - 2 * var(--pad)) / 7.034)/.85 var(--display); letter-spacing: -.01em; margin: clamp(40px, 6vw, 80px) 0 clamp(20px, 3vw, 40px); white-space: nowrap; }
+.footer__big span { display: inline-block; margin-left: -.04em; /* S harfinin sol boşluğu: mürekkep kenarı kaba hizalansın */ background: linear-gradient(180deg, var(--bordo), var(--visne) 60%, transparent); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .footer__bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 14px; color: var(--kum); opacity: .85; padding-top: 20px; padding-right: 72px; border-top: 1px solid var(--cizgi); } /* sağdaki yüzen WhatsApp düğmesi telefonu örtmesin */
 
 .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: var(--bordo); color: var(--krem); display: grid; place-items: center; box-shadow: 0 14px 30px -10px rgba(0, 0, 0, .6); transition: transform .2s; }
