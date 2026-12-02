@@ -87,6 +87,13 @@
     return lines.join("\n");
   }
   if (form) {
+    // Hizmet sayfasından gelindiyse (?hizmet=…) o hizmet seçili açılır
+    var pre = new URLSearchParams(location.search).get("hizmet");
+    if (pre) {
+      var sel = form.elements.hizmet;
+      for (var i = 0; i < sel.options.length; i++) if (sel.options[i].text === pre) sel.value = sel.options[i].value;
+      if (preview && sel.value) preview.textContent = message();
+    }
     form.addEventListener("input", function () { if (preview) preview.textContent = message(); });
     form.addEventListener("submit", function (e) {
       e.preventDefault();
