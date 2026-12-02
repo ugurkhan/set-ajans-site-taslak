@@ -13,6 +13,7 @@
   --visne: #5E1B2D;
   --krem: #F4EEE6;
   --kum: #E8DCD0;
+  --metin: #4A3D41; /* krem zeminde gövde metni (karar 2026-12-02) */
   --cizgi: rgba(244, 238, 230, .14);
   --cizgi-koyu: rgba(26, 20, 22, .14);
   --display: "Unbounded", system-ui, sans-serif;
@@ -110,11 +111,11 @@ em { font-style: normal; }
 .display-light em { color: var(--bordo); font-weight: 300; }
 .hl { background: linear-gradient(120deg, var(--bordo), var(--visne)); color: var(--krem); padding: 0 .18em; border-radius: .22em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .hl--alt { background: var(--siyah); }
-.cross__lead { font-size: 18px; color: #4a3d41; }
+.cross__lead { font-size: 18px; color: var(--metin); }
 .facts { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 0; }
 .facts li { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid var(--cizgi-koyu); }
 .facts strong { font: 600 15px var(--display); color: var(--bordo); }
-.facts span { color: #4a3d41; font-size: 16px; }
+.facts span { color: var(--metin); font-size: 16px; }
 
 /* ---------- Kicker / başlıklar ---------- */
 .kicker { display: inline-flex; align-items: center; gap: 10px; font: 600 13px var(--display); letter-spacing: .14em; color: var(--bordo); margin-bottom: 18px; }
@@ -194,6 +195,8 @@ em { font-style: normal; }
 .region small { font: 600 11px var(--display); letter-spacing: .16em; color: var(--kum); opacity: .8; }
 .region strong { font: 600 clamp(20px, 2vw, 28px)/1.1 var(--display); letter-spacing: -.02em; }
 .region span { font-size: 15px; color: var(--kum); }
+.region__col { container-type: inline-size; }
+.region .nowrap { white-space: nowrap; font-size: min(clamp(20px, 2vw, 28px), 10cqi); } /* 4 dil tek satırda; dar sütunda yazı küçülür, taşmaz */
 
 /* ---------- SSS ---------- */
 .faq { background: var(--krem); color: var(--siyah); padding: clamp(70px, 9vw, 140px) 0; display: grid; grid-template-columns: 1fr 1.3fr; align-items: start; }
@@ -205,7 +208,7 @@ em { font-style: normal; }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; flex-shrink: 0; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--siyah); color: var(--krem); font: 400 22px/1 var(--text); transition: transform .3s, background .3s; }
 .faq details[open] summary::after { transform: rotate(45deg); background: var(--bordo); }
-.faq details p { padding: 0 60px 26px 0; color: #4a3d41; }
+.faq details p { padding: 0 60px 26px 0; color: var(--metin); }
 
 /* ---------- İletişim ---------- */
 .contact { padding: clamp(70px, 9vw, 140px) var(--pad); background: linear-gradient(160deg, var(--visne), var(--siyah) 60%); }
